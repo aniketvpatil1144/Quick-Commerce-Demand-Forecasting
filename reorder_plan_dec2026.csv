@@ -1,0 +1,11 @@
+sku,product,stock_on_hand,days_of_cover,lead_time_days,safety_stock,reorder_point,stockout_date,order_by,order_qty,status
+SKU08,Roasted makhana 100 g,1412,4.6,7,392.0,2543.0,2026-12-05,2026-12-01,5340,Order today - will run out before delivery
+SKU01,Protein bar (pack of 6),2889,4.6,7,335.0,4722.0,2026-12-05,2026-12-01,8232,Order today - will run out before delivery
+SKU03,Trail mix 200 g,1844,5.9,7,247.0,2419.0,2026-12-06,2026-12-01,5160,Order today - will run out before delivery
+SKU05,Organic honey 500 g,1243,8.7,14,248.0,2388.0,2026-12-09,2026-12-01,3084,Order today - will run out before delivery
+SKU07,Coconut water 1 L,3559,14.1,4,143.0,1120.0,2026-12-15,2026-12-10,0,OK
+SKU02,Peanut butter 500 g,5277,16.2,10,267.0,3283.0,2026-12-19,2026-12-06,0,OK
+SKU04,Rolled oats 1 kg,5538,17.9,7,213.0,2382.0,2026-12-19,2026-12-11,0,OK
+SKU09,Dark chocolate 100 g,3801,19.9,10,277.0,2114.0,2026-12-21,2026-12-10,0,OK
+SKU06,Cold coffee can 4-pack,6607,26.6,5,179.0,1418.0,2026-12-24,2026-12-20,0,OK
+SKU10,Granola 450 g,3759,31.0,14,200.0,1850.0,,2026-12-17,0,OK
